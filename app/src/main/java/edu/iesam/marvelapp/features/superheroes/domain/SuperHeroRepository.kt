@@ -1,7 +1,7 @@
 package edu.iesam.marvelapp.features.superheroes.domain
 
 interface SuperHeroRepository {
-    fun getAll(): List<SuperHero>
+    suspend fun getAll(): Result<List<SuperHero>>
     fun save(superheroes: List<SuperHero>)
     fun findById(id: String): SuperHero?
     fun deleteAll()
