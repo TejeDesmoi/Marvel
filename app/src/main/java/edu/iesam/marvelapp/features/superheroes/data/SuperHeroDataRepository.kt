@@ -34,4 +34,9 @@ class SuperHeroDataRepository(
     override fun deleteById(id: String) {
         TODO("Not yet implemented")
     }
+
+    override fun update(superHero: SuperHero) {
+        xmlLocalDataSource.save(mockRemoteDataSource.obtainAll())
+        xmlLocalDataSource.update(superHero)
+    }
 }
