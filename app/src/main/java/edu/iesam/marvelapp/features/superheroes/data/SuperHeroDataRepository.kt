@@ -36,7 +36,8 @@ class SuperHeroDataRepository(
     }
 
     override fun update(superHero: SuperHero) {
-        xmlLocalDataSource.save(mockRemoteDataSource.obtainAll())
-        xmlLocalDataSource.update(superHero)
+        TODO("Not yet implemented")
     }
+
+
 }
