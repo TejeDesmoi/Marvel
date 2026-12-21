@@ -37,7 +37,7 @@
                 android:layout_height="wrap_content"
                 android:textSize="24sp"
                 android:textStyle="bold"
-                tools:text="Spider-Man" />
+                tools:text="Name" />
 
             <TextView
                 android:id="@+id/superhero_slug"
@@ -45,7 +45,14 @@
                 android:layout_height="wrap_content"
                 android:textSize="12sp"
                 android:textColor="@android:color/darker_gray"
-                tools:text="spider-man" />
+                tools:text="Slug" />
+            <TextView
+                android:id="@+id/superhero_occupation"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:textSize="12sp"
+                android:textColor="@android:color/darker_gray"
+                tools:text="Occupation" />
 
         </LinearLayout>
 

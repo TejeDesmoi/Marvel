@@ -42,6 +42,14 @@ dependencies {
     implementation(libs.gson)
     implementation(libs.kSerialization)
 
+    implementation(libs.coil)
+
+
+    implementation(libs.retrofit)
+    implementation(libs.converter.gson)
+    implementation(libs.logging.interceptor)
+
+
     testImplementation(libs.mockAndroid)
     testImplementation(libs.mockAgent)
     testImplementation(libs.junit)

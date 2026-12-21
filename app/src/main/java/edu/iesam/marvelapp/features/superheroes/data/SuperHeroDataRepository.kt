@@ -1,6 +1,7 @@
 package edu.iesam.marvelapp.features.superheroes.data
 
 import edu.iesam.marvelapp.features.superheroes.data.local.xml.SuperHeroXmlLocalDataSource
+import edu.iesam.marvelapp.features.superheroes.data.remote.SuperHeroApiRemoteDataSource
 import edu.iesam.marvelapp.features.superheroes.domain.SuperHero
 import edu.iesam.marvelapp.features.superheroes.domain.SuperHeroRepository
 
@@ -8,25 +9,29 @@ import edu.iesam.marvelapp.features.superheroes.domain.SuperHeroRepository
  * Clase encargada de gestionar la feunte de datos: xml, base de datos, API, etc.
  */
 
-class SuperHeroDataRepository(private val xmlLocalDataSource: SuperHeroXmlLocalDataSource) :
+class SuperHeroDataRepository(
+    private val xmlLocalDataSource: SuperHeroXmlLocalDataSource,
+    val apiRemoteDataSource: SuperHeroApiRemoteDataSource
+) :
     SuperHeroRepository {
 
-    override fun getAll(): List<SuperHero> {
-        return xmlLocalDataSource.getAll()
+    override suspend fun getAll(): Result<List<SuperHero>> {
+        return apiRemoteDataSource.getSuperHeroes()
     }
 
     override fun save(superheroes: List<SuperHero>) {
-        xmlLocalDataSource.save(superheroes)
+        TODO("Not yet implemented")
     }
+
     override fun findById(id: String): SuperHero? {
-        return xmlLocalDataSource.findById(id)
+        TODO("Not yet implemented")
     }
 
     override fun deleteAll() {
-        xmlLocalDataSource.deleteAll()
+        TODO("Not yet implemented")
     }
 
     override fun deleteById(id: String) {
-        xmlLocalDataSource.deleteById(id)
+        TODO("Not yet implemented")
     }
 }
